@@ -9,7 +9,6 @@ Compteur de points pour jeux de société, cartes et sports. C'est une PWA : ell
 - Les appuis séparés de moins de 2 secondes forment un seul coup. Chaque appui est enregistré immédiatement.
 - Annulation du dernier coup et correction de tous les coups.
 - Tri par score, graphique, historique, nouvelle partie avec les mêmes joueurs.
-- Bouton d'installation dans l'historique (Chrome, Edge, et marche à suivre sur iPhone).
 - Thème automatique, clair ou sombre. L'écran reste allumé pendant la partie.
 
 ## Commandes

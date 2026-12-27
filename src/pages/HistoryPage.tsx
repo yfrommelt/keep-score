@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import BottomNav from "../components/BottomNav";
 import GameMenu from "../components/GameMenu";
 import Icon from "../components/Icon";
-import InstallButton from "../components/InstallButton";
 import TopBar from "../components/TopBar";
 import { sortedPlayers, total } from "../game";
 import { useGames, useTheme } from "../hooks";
@@ -19,7 +18,6 @@ export default function HistoryPage() {
   return (
     <>
       <TopBar title="Historique">
-        <InstallButton />
         <button
           className="icon-button"
           onClick={cycleTheme}
