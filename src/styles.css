@@ -226,6 +226,23 @@ a {
   text-align: center;
 }
 
+/* Install */
+
+.install {
+  min-height: 44px;
+  padding: 0 16px 0 12px;
+}
+
+.install-steps {
+  margin: 0;
+  padding: 0 0 8px 24px;
+  line-height: 2.2;
+}
+
+.install-steps .icon {
+  vertical-align: middle;
+}
+
 /* History */
 
 .history {
